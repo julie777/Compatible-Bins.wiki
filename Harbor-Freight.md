@@ -1,0 +1,1 @@
+Harbor Freight makes several small parts organizer containers of different sizes that use removable bins. These are an inexpensive clone of the Stanley organizers. They use thinner plastic and bins are very flexible. However, they are probably the cheapest system available.
